@@ -36,7 +36,7 @@ h2 { font-size:17pt; color:#0e4d3a; margin:11mm 16mm 5mm; }
 
 CN = dict(
     name="岑荣马<br>Matcen", role="AI 外贸获客<br>AI 工作流搭建",
-    line="2023 年进入外贸 · 深圳<br>ChatGPT + Claude 双模型<br>一个人跑通外贸获客全流程",
+    line="2023 年接触外贸 · 2025 年全职 · 深圳<br>ChatGPT + Claude 双模型<br>一个人跑通外贸获客全流程",
     tag="海外客户到厂来访",
     nums=[("150+", "网站自然询盘"), ("90分", "SEO 审核"), ("55+", "投流线索"), ("28", "主动开发询盘")],
     h2="我能帮你做",
@@ -46,7 +46,7 @@ CN = dict(
 )
 EN = dict(
     name="Matcen<br>(Rongma Cen)", role="AI Workflow Builder<br>B2B Growth",
-    line="In foreign trade since 2023 · Shenzhen<br>ChatGPT + Claude power user<br>Runs the full B2B lead funnel solo",
+    line="In foreign trade since 2023 · full-time since 2025<br>ChatGPT + Claude power user<br>Runs the full B2B lead funnel solo",
     tag="Overseas buyer factory visit",
     nums=[("150+", "organic inquiries"), ("90/100", "SEO audit"), ("55+", "ad leads"), ("28", "prospected inquiries")],
     h2="What I can do for you",
